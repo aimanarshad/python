@@ -1,0 +1,7 @@
+click.group------------>initialize the cli
+docString---->to add commnet on function and tell what work will this function perform
+click.command----->to give command har function sy pehly deni h ye
+@click.argument----->to take input
+@click.echo----->print function
+not---->the value not in list
+in enumerate---->loop each task and give them numberss so that easy to access
